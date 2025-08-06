@@ -1,3 +1,3 @@
 # demoproject
 this is my first git repository
-author:ayush
+author:ayush eats chicken
